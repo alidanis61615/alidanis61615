@@ -16,10 +16,10 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 | Proje | Çözdüğü ihtiyaç | Teknik çalışma | İncele |
 | --- | --- | --- | --- |
-| **Kalori Hesaplayıcı** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
+| **PaketKap – Gıda İsrafını Azaltan Sürpriz Paket Uygulaması** | Kafe, fırın, restoran ve marketlerdeki fazla gıdaları uygun fiyatlı sürpriz paketlerle değerlendirmek | React 18, TypeScript, Vite, Tailwind CSS, Radix UI, React Router, Zustand, Recharts; mobil uyumlu web prototipi | [7 ekran ve kaynak kodu](https://github.com/alidanis61615/PaketKap) |
 | **TaskFlow** | Görevleri öncelik, kategori ve son tarihe göre düzenlemek | SQLite CRUD ve sürüm geçişleri, arama/filtreleme, kalıcı tema tercihi | [Ekranlar ve kod](https://github.com/alidanis61615/TaskFlow) · [Android APK ve demo](https://github.com/alidanis61615/TaskFlow/releases/latest) · [Ekran/SQLite testleri](https://github.com/alidanis61615/TaskFlow/tree/main/test) |
+| **Kalori Hesaplayıcı** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
 | **OkuTrack** | Öğrencilerin okuma alışkanlıklarını kaydetmek ve analiz etmek | Öğrenci analizi, 7 günlük grafik, CSV raporu, JSON yedekleme | [Canlı demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Kaynak kodu](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
-| **PaketKap** | Gıda israfını azaltmak için uygun fiyatlı sürpriz paketleri keşfetmek | React, TypeScript, Vite, Zustand; sepet ve sipariş akışları içeren mobil uyumlu web prototipi | [7 ekran ve kaynak kodu](https://github.com/alidanis61615/PaketKap) |
 
 ### Çalışan uygulamalardan ekran görüntüleri
 
@@ -42,9 +42,21 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 Görüntülerdeki kayıtlar kurgusal demo verileridir.
 
-### PaketKap — Gıdayı Kurtar
+### PaketKap – Gıda İsrafını Azaltan Sürpriz Paket Uygulaması
 
-Kafe, fırın ve restoranlardaki fazla gıdaları sürpriz paketlerle değerlendirmeyi hedefleyen mobil uyumlu web prototipi. Ödeme, giriş ve işletme verileri demo amaçlıdır.
+**Mayıs 2026 – Devam ediyor** · Mobil uyumlu web uygulaması prototipi
+
+Kafe, fırın, restoran ve marketlerdeki fazla gıdaların indirimli sürpriz paketler olarak değerlendirilmesini hedefler.
+
+- **İşletme ve paket keşfi:** Kategori, arama ve şehir seçimi.
+- **Sipariş akışları:** Sepet, sipariş takibi ve QR kodla teslim alma ekranları.
+- **Etki ve hedefler:** Kurtarılan gıda, tasarruf ve CO₂ göstergeleri; haftalık hedef, XP ve rozet sistemi.
+- **İşletme paneli:** İşletmeler için ayrı paket yönetim arayüzü.
+- **Veri saklama:** Zustand ile kullanıcı, sepet ve sipariş verilerinin tarayıcıda kalıcı tutulması.
+
+**Teknolojiler:** React 18, TypeScript, Vite, Tailwind CSS, Radix UI, React Router, Zustand, Recharts.
+
+**Prototip kapsamı:** Giriş, ödeme ve telefon doğrulama akışları simülasyondur; işletme, stok, fiyat ve çevresel etki değerleri demo verileridir.
 
 <p align="center">
   <a href="https://github.com/alidanis61615/PaketKap"><img src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/01-ana-sayfa.jpg" alt="PaketKap ana sayfası: sürpriz paketler ve kategoriler" width="230"></a>
@@ -57,7 +69,8 @@ Kafe, fırın ve restoranlardaki fazla gıdaları sürpriz paketlerle değerlend
 | Alan | Teknolojiler |
 | --- | --- |
 | Mobil | Flutter, Dart, Android Studio, Material 3 |
-| Web | HTML5, CSS3, JavaScript |
+| Web | React 18, TypeScript, Vite, Tailwind CSS, Radix UI, React Router, HTML5, CSS3, JavaScript, WordPress |
+| Durum yönetimi ve grafikler | Zustand, Recharts |
 | Veri | SQLite, SharedPreferences, localStorage, JSON |
 | Geliştirme ve doğrulama | Git, GitHub, GitHub Actions, Flutter testleri |
 
@@ -74,3 +87,7 @@ Kafe, fırın ve restoranlardaki fazla gıdaları sürpriz paketlerle değerlend
 [Kalori Takip kontrolleri](https://github.com/alidanis61615/Kalori-Takip/actions) · [TaskFlow kontrolleri](https://github.com/alidanis61615/TaskFlow/actions) · [OkuTrack kontrolleri](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions)
 
 **[LinkedIn üzerinden iletişime geçebilirsiniz.](https://www.linkedin.com/in/alidanis61615/)** · [alidanis61615@gmail.com](mailto:alidanis61615@gmail.com)
+
+## Diller
+
+Türkçe: Ana dil · İngilizce: B1 · Arapça: Başlangıç
