@@ -19,6 +19,7 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 | **Kalori Hesaplayıcı** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
 | **TaskFlow** | Görevleri öncelik, kategori ve son tarihe göre düzenlemek | SQLite CRUD ve sürüm geçişleri, arama/filtreleme, kalıcı tema tercihi | [Ekranlar ve kod](https://github.com/alidanis61615/TaskFlow) · [Android APK ve demo](https://github.com/alidanis61615/TaskFlow/releases/latest) · [Ekran/SQLite testleri](https://github.com/alidanis61615/TaskFlow/tree/main/test) |
 | **OkuTrack** | Öğrencilerin okuma alışkanlıklarını kaydetmek ve analiz etmek | Öğrenci analizi, 7 günlük grafik, CSV raporu, JSON yedekleme | [Canlı demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Kaynak kodu](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
+| **PaketKap** | Gıda israfını azaltmak için uygun fiyatlı sürpriz paketleri keşfetmek | React, TypeScript, Vite, Zustand; sepet ve sipariş akışları içeren mobil uyumlu web prototipi | [7 ekran ve kaynak kodu](https://github.com/alidanis61615/PaketKap) |
 
 ### Çalışan uygulamalardan ekran görüntüleri
 
@@ -40,6 +41,16 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 [7 günlük grafik ve öğrenci analizi](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-#ekran-görüntüleri) · [Canlı demoyu dene](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/)
 
 Görüntülerdeki kayıtlar kurgusal demo verileridir.
+
+### PaketKap — Gıdayı Kurtar
+
+Kafe, fırın ve restoranlardaki fazla gıdaları sürpriz paketlerle değerlendirmeyi hedefleyen mobil uyumlu web prototipi. Ödeme, giriş ve işletme verileri demo amaçlıdır.
+
+<p align="center">
+  <a href="https://github.com/alidanis61615/PaketKap"><img src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/01-ana-sayfa.jpg" alt="PaketKap ana sayfası: sürpriz paketler ve kategoriler" width="230"></a>
+</p>
+
+[7 ekran görüntüsü, kurulum ve kaynak kodu](https://github.com/alidanis61615/PaketKap)
 
 ## Kullandığım teknolojiler
 
