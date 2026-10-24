@@ -3,24 +3,24 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ali-danis-3657b2435/"><b>İletişim / LinkedIn</b></a> ·
+  <a href="https://www.linkedin.com/in/alidanis61615/"><b>İletişim / LinkedIn</b></a> ·
   <a href="https://alidanis61615.github.io/index/"><b>Canlı portföy</b></a> ·
   <a href="https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/"><b>Canlı demo</b></a>
 </p>
 
 Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yılında **3.24 / 4.00** not ortalamasıyla mezun oldum. Yazılım geliştirici olarak Flutter ve Dart ile mobil uygulamalar, JavaScript ile web projeleri geliştiriyorum. Kullanıcı ihtiyaçlarını anlaşılır arayüzlere dönüştürmeye, verileri kalıcı saklamaya ve geliştirdiğim kodu test etmeye odaklanıyorum.
 
-**Yazılım geliştirme alanında iş fırsatlarına açığım.** Öğrenmeye açık, sorumluluk sahibi ve ekip içinde katkı sunmaya istekli bir geliştiriciyim.
+**Junior Flutter / Mobile / Software Developer pozisyonlarına açığım.** İstanbul’da ofis veya hibrit, ayrıca uzaktan çalışabilirim. Flutter, Dart ve SQLite ile mobil projeler geliştiriyorum.
 
 ## Öne çıkan projeler
 
 | Proje | Çözdüğü ihtiyaç | Teknik çalışma | İncele |
 | --- | --- | --- | --- |
-| **Kalori Takip** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
+| **Kalori Hesaplayıcı** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
 | **TaskFlow** | Görevleri öncelik, kategori ve son tarihe göre düzenlemek | SQLite CRUD ve sürüm geçişleri, arama/filtreleme, kalıcı tema tercihi | [Ekranlar ve kod](https://github.com/alidanis61615/TaskFlow) · [Android APK ve demo](https://github.com/alidanis61615/TaskFlow/releases/latest) · [Ekran/SQLite testleri](https://github.com/alidanis61615/TaskFlow/tree/main/test) |
 | **OkuTrack** | Öğrencilerin okuma alışkanlıklarını kaydetmek ve analiz etmek | Öğrenci analizi, 7 günlük grafik, CSV raporu, JSON yedekleme | [Canlı demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Kaynak kodu](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
 
-### Uygulamalardan dolu ekranlar
+### Çalışan uygulamalardan ekran görüntüleri
 
 <p align="center">
   <a href="https://github.com/alidanis61615/Kalori-Takip"><img src="https://raw.githubusercontent.com/alidanis61615/Kalori-Takip/main/docs/media/kalori-gun-ozeti.png" alt="Kalori Takip Android uygulamasında günlük beslenme özeti" width="200"></a>
@@ -31,6 +31,15 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 <p align="center">Android emülatöründe çalışan uygulamalar · Örnek verilerle oluşturulmuş ekranlar</p>
 
 <p align="center"><b>Kalori Takip</b> — Kalori ve beslenme takibi &nbsp; · &nbsp; <b>TaskFlow</b> — Görev yönetimi</p>
+
+
+### OkuTrack — Web uygulaması
+
+[![OkuTrack ana paneli, öğrenci ve kitap kayıtları](https://raw.githubusercontent.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/main/docs/media/okutrack-dashboard.jpg)](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-)
+
+[7 günlük grafik ve öğrenci analizi](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-#ekran-görüntüleri) · [Canlı demoyu dene](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/)
+
+Görüntülerdeki kayıtlar kurgusal demo verileridir.
 
 ## Kullandığım teknolojiler
 
@@ -53,4 +62,4 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 [Kalori Takip kontrolleri](https://github.com/alidanis61615/Kalori-Takip/actions) · [TaskFlow kontrolleri](https://github.com/alidanis61615/TaskFlow/actions) · [OkuTrack kontrolleri](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions)
 
-**[LinkedIn üzerinden iletişime geçebilirsiniz.](https://www.linkedin.com/in/ali-danis-3657b2435/)**
+**[LinkedIn üzerinden iletişime geçebilirsiniz.](https://www.linkedin.com/in/alidanis61615/)** · [alidanis61615@gmail.com](mailto:alidanis61615@gmail.com)
