@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+gorevler.json
+su_kayitlari.json
+*.tmp

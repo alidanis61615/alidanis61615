@@ -1,0 +1,5 @@
+[
+  {"sehir": "İstanbul", "sicaklik_c": 12, "durum": "Bulutlu"},
+  {"sehir": "Trabzon", "sicaklik_c": 10, "durum": "Yağmurlu"},
+  {"sehir": "Edirne", "sicaklik_c": 7, "durum": "Parçalı bulutlu"}
+]
