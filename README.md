@@ -1,3 +1,9 @@
+
+
+> **Mobile & web development portfolio**
+>
+> [Portfolio](https://alidanis61615.github.io/index/) · [Repositories](https://github.com/alidanis61615?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/alidanis61615/)
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/alidanis61615/index/main/assets/profile-banner.svg" alt="Ali Danış | Mobile & Web Developer" width="100%" />
 </p>
