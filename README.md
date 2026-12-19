@@ -1,12 +1,68 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alidanis61615/index/main/assets/profile-banner.svg" alt="Ali Danış — Yazılım Geliştirici, Mobil Teknolojileri mezunu" width="100%">
+  <img src="https://raw.githubusercontent.com/alidanis61615/index/main/assets/profile-banner.svg" alt="Ali Danış | Mobile & Web Developer" width="100%" />
+</p>
+
+<h1 align="center">Hi, I'm Ali Danış 👋</h1>
+<p align="center"><strong>Junior Software Developer · Flutter / Dart · React / TypeScript</strong></p>
+<p align="center">Building thoughtful mobile and web experiences, with a focus on reliable local data, usability, and testing.</p>
+
+<p align="center">
+  <a href="https://alidanis61615.github.io/index/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-173957?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/alidanis61615/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/thecodewithali_/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-thecodewithali__-C13584?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alidanis61615/"><b>İletişim / LinkedIn</b></a> ·
-  <a href="https://alidanis61615.github.io/index/"><b>Canlı portföy</b></a> ·
-  <a href="https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/"><b>Canlı demo</b></a>
+  <a href="mailto:alidanis61615@gmail.com">Email</a> ·
+  <a href="https://github.com/alidanis61615?tab=repositories">Repositories</a> ·
+  <a href="https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/">Live web demo</a>
 </p>
+
+---
+
+### About me / Hakkımda
+
+I'm a **Mobile Technologies associate-degree graduate from Trakya University (2026)**, based in Istanbul, Türkiye. I build Flutter applications and responsive web projects, paying particular attention to **data persistence, validation, understandable interfaces, and automated testing**.
+
+- **Currently:** Developing my software engineering portfolio and improving my full-stack and mobile development skills.
+- **Open to:** Junior Flutter, Mobile Developer, Frontend Developer, and Software Developer opportunities; on-site/hybrid in Istanbul or remote.
+- **Technical focus:** Flutter · Dart · Kotlin · Java · JavaScript · TypeScript · React · SQLite.
+- **Background:** Mobile Technologies, Trakya University · GPA: 3.24 / 4.00.
+
+### Selected work
+
+| Project | What it demonstrates | Explore |
+| :--- | :--- | :--- |
+| **[PaketKap](https://github.com/alidanis61615/PaketKap)** | Responsive food-rescue prototype; React, TypeScript, Zustand, package discovery and order UI. **Demo-only checkout and authentication.** | [Code & screenshots](https://github.com/alidanis61615/PaketKap) |
+| **[TaskFlow](https://github.com/alidanis61615/TaskFlow)** | Offline Flutter task manager with SQLite migrations, filters, preferences, widget and database tests. | [Repository](https://github.com/alidanis61615/TaskFlow) · [APK releases](https://github.com/alidanis61615/TaskFlow/releases/latest) |
+| **[Kalori Takip](https://github.com/alidanis61615/Kalori-Takip)** | Flutter nutrition tracking, SQLite storage, trends and verified JSON backup/restore. **University team-project background; documented individual contributions.** | [Repository](https://github.com/alidanis61615/Kalori-Takip) · [APK releases](https://github.com/alidanis61615/Kalori-Takip/releases/latest) |
+| **[OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-)** | Reading tracker with charts, CSV export, JSON backup validation and automated behavior tests. | [Try live demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Code](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
+
+<p align="center">
+  <a href="https://github.com/alidanis61615/Kalori-Takip"><img alt="Kalori Takip nutrition overview" src="https://raw.githubusercontent.com/alidanis61615/Kalori-Takip/main/docs/media/kalori-gun-ozeti.png" width="185" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/alidanis61615/TaskFlow"><img alt="TaskFlow task manager" src="https://raw.githubusercontent.com/alidanis61615/TaskFlow/main/docs/media/taskflow-light.png" width="185" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/alidanis61615/PaketKap"><img alt="PaketKap food-rescue prototype" src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/01-ana-sayfa.jpg" width="185" /></a>
+</p>
+
+### Technologies & tools
+
+**Mobile:** Flutter, Dart, Kotlin, Android Studio, Material 3  
+**Frontend:** HTML5, CSS3, JavaScript, TypeScript, React, Vite, Tailwind CSS  
+**Data & state:** SQLite, SharedPreferences, localStorage, Zustand, JSON  
+**Other:** Java, Python, C# / Unity, WordPress, Git, GitHub Actions
+
+### Quality and engineering approach
+
+I focus on transparent scope, reproducible demos and code that can be reviewed. Project READMEs include setup instructions, screenshots and implementation notes. My Flutter repositories document model/database/widget testing and CI workflows; OkuTrack provides automated behavior tests.
+
+**Code walkthroughs:** [Kalori Takip data and backup](https://github.com/alidanis61615/Kalori-Takip/tree/main/lib/services) · [TaskFlow application](https://github.com/alidanis61615/TaskFlow/tree/main/lib) · [OkuTrack validation](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/blob/main/core.js)
+
+---
+
+<details>
+<summary><strong>🇹🇷 Türkçe — Profil ve projeler</strong></summary>
 
 Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yılında **3.24 / 4.00** not ortalamasıyla mezun oldum. Yazılım geliştirici olarak Flutter ve Dart ile mobil uygulamalar, JavaScript ile web projeleri geliştiriyorum. Kullanıcı ihtiyaçlarını anlaşılır arayüzlere dönüştürmeye, verileri kalıcı saklamaya ve geliştirdiğim kodu test etmeye odaklanıyorum.
 
@@ -86,8 +142,15 @@ Kafe, fırın, restoran ve marketlerdeki fazla gıdaların indirimli sürpriz pa
 
 [Kalori Takip kontrolleri](https://github.com/alidanis61615/Kalori-Takip/actions) · [TaskFlow kontrolleri](https://github.com/alidanis61615/TaskFlow/actions) · [OkuTrack kontrolleri](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions)
 
-**[LinkedIn üzerinden iletişime geçebilirsiniz.](https://www.linkedin.com/in/alidanis61615/)** · [alidanis61615@gmail.com](mailto:alidanis61615@gmail.com)
+**İletişim:** [LinkedIn](https://www.linkedin.com/in/alidanis61615/) · [E-posta](mailto:alidanis61615@gmail.com) · [Instagram](https://www.instagram.com/thecodewithali_/)
 
 ## Diller
 
 Türkçe: Ana dil · İngilizce: B1 · Arapça: Başlangıç
+
+</details>
+
+---
+
+<p align="center"><strong>Let's build something useful.</strong><br/>
+<a href="https://www.linkedin.com/in/alidanis61615/">LinkedIn</a> · <a href="mailto:alidanis61615@gmail.com">E-posta</a> · <a href="https://www.instagram.com/thecodewithali_/">Instagram</a> · <a href="https://alidanis61615.github.io/index/">Portföy</a></p>
