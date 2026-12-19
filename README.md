@@ -67,6 +67,19 @@ I focus on transparent scope, reproducible demos and code that can be reviewed. 
 
 ---
 
+## Project verification
+
+| Project | Recorded successful checks |
+| --- | --- |
+| [PaketKap](https://github.com/alidanis61615/PaketKap) | [TypeScript and Vite build](https://github.com/alidanis61615/PaketKap/actions/runs/50492301328) |
+| [Kalori Takip](https://github.com/alidanis61615/Kalori-Takip) | [Flutter analysis and tests](https://github.com/alidanis61615/Kalori-Takip/actions/runs/50492304724) |
+| [TaskFlow](https://github.com/alidanis61615/TaskFlow) | [Flutter analysis and tests](https://github.com/alidanis61615/TaskFlow/actions/runs/50492307592) |
+| [OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) | [JavaScript checks and tests](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions/runs/50492311099) |
+| [Portfolio](https://github.com/alidanis61615/index) | [Site build and deployment](https://github.com/alidanis61615/index/actions/runs/50491326646) |
+
+These links document recorded CI runs; subsequent commits may have different results.
+
+
 <details>
 <summary><strong>🇹🇷 Türkçe — Profil ve projeler</strong></summary>
 
