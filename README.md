@@ -52,6 +52,10 @@ I'm a **Mobile Technologies associate-degree graduate from Trakya University (20
   <a href="https://github.com/alidanis61615/PaketKap"><img alt="PaketKap food-rescue prototype" src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/02-musteri.jpg" width="185" /></a>
 </p>
 
+### Free Python learning resources
+
+[**Code With Ali — Python in 5 projects**](https://github.com/alidanis61615/code-with-ali-python-5-proje) — Turkish beginner-friendly examples, Python source files, unit tests and a downloadable PDF guide. The weather example uses sample data, not live forecasts.
+
 ### Technologies & tools
 
 **Mobile:** Flutter, Dart, Kotlin, Android Studio, Material 3  
@@ -138,6 +142,10 @@ Kafe, fırın, restoran ve marketlerdeki fazla gıdaların indirimli sürpriz pa
 </p>
 
 [Güncel ekran görüntüleri, kurulum ve kaynak kodu](https://github.com/alidanis61615/PaketKap)
+
+## Ücretsiz Python eğitimi
+
+[**5 Projeyle Python'a Başla**](https://github.com/alidanis61615/code-with-ali-python-5-proje) — Başlangıç seviyesinde Türkçe örnekler, kaynak kodlar, birim testleri ve indirilebilir PDF rehberi.
 
 ## Kullandığım teknolojiler
 
