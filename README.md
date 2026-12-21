@@ -45,11 +45,11 @@ I'm a **Mobile Technologies associate-degree graduate from Trakya University (20
 | **[OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-)** | Reading tracker with charts, CSV export, JSON backup validation and automated behavior tests. | [Try live demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Code](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
 
 <p align="center">
-  <a href="https://github.com/alidanis61615/Kalori-Takip"><img alt="Kalori Takip nutrition overview" src="https://raw.githubusercontent.com/alidanis61615/Kalori-Takip/main/docs/media/kalori-gun-ozeti.png" width="185" /></a>
+  <a href="https://github.com/alidanis61615/Kalori-Takip"><img alt="Kalori Takip nutrition overview" src="https://raw.githubusercontent.com/alidanis61615/Kalori-Takip/main/docs/media/v1.3.0/kalori-gun-ozeti.png" width="185" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/alidanis61615/TaskFlow"><img alt="TaskFlow task manager" src="https://raw.githubusercontent.com/alidanis61615/TaskFlow/main/docs/media/taskflow-light.png" width="185" /></a>
+  <a href="https://github.com/alidanis61615/TaskFlow"><img alt="TaskFlow task manager" src="https://raw.githubusercontent.com/alidanis61615/TaskFlow/main/docs/media/v1.2.0/taskflow-light.png" width="185" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/alidanis61615/PaketKap"><img alt="PaketKap food-rescue prototype" src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/01-ana-sayfa.jpg" width="185" /></a>
+  <a href="https://github.com/alidanis61615/PaketKap"><img alt="PaketKap food-rescue prototype" src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/02-musteri.jpg" width="185" /></a>
 </p>
 
 ### Technologies & tools
@@ -72,9 +72,9 @@ I focus on transparent scope, reproducible demos and code that can be reviewed. 
 | Project | Recorded successful checks |
 | --- | --- |
 | [PaketKap](https://github.com/alidanis61615/PaketKap) | [TypeScript and Vite build](https://github.com/alidanis61615/PaketKap/actions/runs/50492301328) |
-| [Kalori Takip](https://github.com/alidanis61615/Kalori-Takip) | [Flutter analysis and tests](https://github.com/alidanis61615/Kalori-Takip/actions/runs/50492304724) |
-| [TaskFlow](https://github.com/alidanis61615/TaskFlow) | [Flutter analysis and tests](https://github.com/alidanis61615/TaskFlow/actions/runs/50492307592) |
-| [OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) | [JavaScript checks and tests](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions/runs/50492311099) |
+| [Kalori Takip](https://github.com/alidanis61615/Kalori-Takip) | [Android v1.3.0 verified release](https://github.com/alidanis61615/Kalori-Takip/actions/runs/50648357082) |
+| [TaskFlow](https://github.com/alidanis61615/TaskFlow) | [Android v1.2.0 verified release](https://github.com/alidanis61615/TaskFlow/actions/runs/50645857393) |
+| [OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) | [Chromium v1.3.0 verification](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions/runs/50652106981) |
 | [Portfolio](https://github.com/alidanis61615/index) | [Site build and deployment](https://github.com/alidanis61615/index/actions/runs/50491326646) |
 
 These links document recorded CI runs; subsequent commits may have different results.
@@ -91,7 +91,7 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 | Proje | Çözdüğü ihtiyaç | Teknik çalışma | İncele |
 | --- | --- | --- | --- |
-| **PaketKap – Gıda İsrafını Azaltan Sürpriz Paket Uygulaması** | Kafe, fırın, restoran ve marketlerdeki fazla gıdaları uygun fiyatlı sürpriz paketlerle değerlendirmek | React 18, TypeScript, Vite, Tailwind CSS, Radix UI, React Router, Zustand, Recharts; mobil uyumlu web prototipi | [7 ekran ve kaynak kodu](https://github.com/alidanis61615/PaketKap) |
+| **PaketKap – Gıda İsrafını Azaltan Sürpriz Paket Uygulaması** | Kafe, fırın, restoran ve marketlerdeki fazla gıdaları uygun fiyatlı sürpriz paketlerle değerlendirmek | React 18, TypeScript, Vite, Tailwind CSS, Radix UI, React Router, Zustand, Recharts; mobil uyumlu web prototipi | [Güncel ekranlar ve kaynak kodu](https://github.com/alidanis61615/PaketKap) |
 | **TaskFlow** | Görevleri öncelik, kategori ve son tarihe göre düzenlemek | SQLite CRUD ve sürüm geçişleri, arama/filtreleme, kalıcı tema tercihi | [Ekranlar ve kod](https://github.com/alidanis61615/TaskFlow) · [Android APK ve demo](https://github.com/alidanis61615/TaskFlow/releases/latest) · [Ekran/SQLite testleri](https://github.com/alidanis61615/TaskFlow/tree/main/test) |
 | **Kalori Hesaplayıcı** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
 | **OkuTrack** | Öğrencilerin okuma alışkanlıklarını kaydetmek ve analiz etmek | Öğrenci analizi, 7 günlük grafik, CSV raporu, JSON yedekleme | [Canlı demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Kaynak kodu](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
@@ -99,9 +99,9 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 ### Çalışan uygulamalardan ekran görüntüleri
 
 <p align="center">
-  <a href="https://github.com/alidanis61615/Kalori-Takip"><img src="https://raw.githubusercontent.com/alidanis61615/Kalori-Takip/main/docs/media/kalori-gun-ozeti.png" alt="Kalori Takip Android uygulamasında günlük beslenme özeti" width="200"></a>
+  <a href="https://github.com/alidanis61615/Kalori-Takip"><img src="https://raw.githubusercontent.com/alidanis61615/Kalori-Takip/main/docs/media/v1.3.0/kalori-gun-ozeti.png" alt="Kalori Takip Android uygulamasında günlük beslenme özeti" width="200"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/alidanis61615/TaskFlow"><img src="https://raw.githubusercontent.com/alidanis61615/TaskFlow/main/docs/media/taskflow-light.png" alt="TaskFlow Android uygulamasında görev listesi" width="200"></a>
+  <a href="https://github.com/alidanis61615/TaskFlow"><img src="https://raw.githubusercontent.com/alidanis61615/TaskFlow/main/docs/media/v1.2.0/taskflow-light.png" alt="TaskFlow Android uygulamasında görev listesi" width="200"></a>
 </p>
 
 <p align="center">Android emülatöründe çalışan uygulamalar · Örnek verilerle oluşturulmuş ekranlar</p>
@@ -111,9 +111,9 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 ### OkuTrack — Web uygulaması
 
-[![OkuTrack ana paneli, öğrenci ve kitap kayıtları](https://raw.githubusercontent.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/main/docs/media/okutrack-dashboard.jpg)](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-)
+[![OkuTrack ana paneli, öğrenci ve kitap kayıtları](https://raw.githubusercontent.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/main/docs/media/v1.3.0/dashboard.jpg)](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-)
 
-[7 günlük grafik ve öğrenci analizi](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-#ekran-görüntüleri) · [Canlı demoyu dene](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/)
+[7/30 günlük grafik ve öğrenci analizi doğrulaması](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/blob/main/docs/media/v1.3.0/verification.json) · [Canlı demoyu dene](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/)
 
 Görüntülerdeki kayıtlar kurgusal demo verileridir.
 
@@ -134,10 +134,10 @@ Kafe, fırın, restoran ve marketlerdeki fazla gıdaların indirimli sürpriz pa
 **Prototip kapsamı:** Giriş, ödeme ve telefon doğrulama akışları simülasyondur; işletme, stok, fiyat ve çevresel etki değerleri demo verileridir.
 
 <p align="center">
-  <a href="https://github.com/alidanis61615/PaketKap"><img src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/01-ana-sayfa.jpg" alt="PaketKap ana sayfası: sürpriz paketler ve kategoriler" width="230"></a>
+  <a href="https://github.com/alidanis61615/PaketKap"><img src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/02-musteri.jpg" alt="PaketKap ana sayfası: sürpriz paketler ve kategoriler" width="230"></a>
 </p>
 
-[7 ekran görüntüsü, kurulum ve kaynak kodu](https://github.com/alidanis61615/PaketKap)
+[Güncel ekran görüntüleri, kurulum ve kaynak kodu](https://github.com/alidanis61615/PaketKap)
 
 ## Kullandığım teknolojiler
 
