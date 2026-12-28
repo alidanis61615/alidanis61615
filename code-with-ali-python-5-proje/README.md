@@ -4,8 +4,10 @@
 
 ## İndir
 
-- [📘 Adım adım PDF rehberi](Code-With-Ali_5-Proje_Rehberi.pdf)
-- [📦 Tüm kaynak kodlar ve rehber (ZIP)](Code-With-Ali_5-Proje_Kaynak-Kodlar.zip)
+- [📘 Adım adım PDF rehberini doğrudan indir](https://raw.githubusercontent.com/alidanis61615/alidanis61615/main/code-with-ali-python-5-proje/Code-With-Ali_5-Proje_Rehberi.pdf)
+- [📦 Tüm kaynak kodları ve rehberi doğrudan indir (ZIP)](https://raw.githubusercontent.com/alidanis61615/alidanis61615/main/code-with-ali-python-5-proje/Code-With-Ali_5-Proje_Kaynak-Kodlar.zip)
+
+Telefonunda GitHub önizlemesi açılmıyorsa yukarıdaki doğrudan indirme bağlantılarını kullan ve dosyayı İndirilenler bölümünden aç.
 
 İlk kez Python yazıyorsan ZIP'i indir, çıkar ve `kaynak-kodlar` klasörünü terminalde aç. Python 3 yeterli; ek paket gerekmez.
 
