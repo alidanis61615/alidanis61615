@@ -39,7 +39,7 @@ I'm a **Mobile Technologies associate-degree graduate from Trakya University (20
 
 | Project | What it demonstrates | Explore |
 | :--- | :--- | :--- |
-| **[PaketKap](https://github.com/alidanis61615/PaketKap)** | Responsive food-rescue prototype; React, TypeScript, Zustand, package discovery and order UI. **Demo-only checkout and authentication.** | [Code & screenshots](https://github.com/alidanis61615/PaketKap) |
+| **Doyakal** | Mobile-friendly food-rescue prototype (formerly PaketKap); React, TypeScript and Zustand; package discovery and an illustrative order flow. Example data; no real checkout demonstrated. | [Project introduction](https://www.instagram.com/reel/DhVliLdSnK9/) · [Demo screenshot](https://github.com/alidanis61615/alidanis61615.github.io/blob/main/doyakal.webp) |
 | **[TaskFlow](https://github.com/alidanis61615/TaskFlow)** | Offline Flutter task manager with SQLite migrations, filters, preferences, widget and database tests. | [Repository](https://github.com/alidanis61615/TaskFlow) · [APK releases](https://github.com/alidanis61615/TaskFlow/releases/latest) |
 | **[Kalori Takip](https://github.com/alidanis61615/Kalori-Takip)** | Flutter nutrition tracking, SQLite storage, trends and verified JSON backup/restore. **University team-project background; documented individual contributions.** | [Repository](https://github.com/alidanis61615/Kalori-Takip) · [APK releases](https://github.com/alidanis61615/Kalori-Takip/releases/latest) |
 | **[OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-)** | Reading tracker with charts, CSV export, JSON backup validation and automated behavior tests. | [Try live demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Code](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
@@ -49,7 +49,7 @@ I'm a **Mobile Technologies associate-degree graduate from Trakya University (20
   &nbsp;&nbsp;
   <a href="https://github.com/alidanis61615/TaskFlow"><img alt="TaskFlow task manager" src="https://raw.githubusercontent.com/alidanis61615/TaskFlow/main/docs/media/v1.2.0/taskflow-light.png" width="185" /></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/alidanis61615/PaketKap"><img alt="PaketKap food-rescue prototype" src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/02-musteri.jpg" width="185" /></a>
+  <a href="https://github.com/alidanis61615/alidanis61615.github.io/blob/main/doyakal.webp"><img alt="Doyakal mobile web example data" src="https://raw.githubusercontent.com/alidanis61615/alidanis61615.github.io/main/doyakal.webp" width="185" /></a>
 </p>
 
 ### Free Python learning resources
@@ -75,13 +75,13 @@ I focus on transparent scope, reproducible demos and code that can be reviewed. 
 
 | Project | Recorded successful checks |
 | --- | --- |
-| [PaketKap](https://github.com/alidanis61615/PaketKap) | [TypeScript and Vite build](https://github.com/alidanis61615/PaketKap/actions/runs/50492301328) |
+| Doyakal | [Public project introduction](https://www.instagram.com/reel/DhVliLdSnK9/) · [Demo screenshot](https://github.com/alidanis61615/alidanis61615.github.io/blob/main/doyakal.webp). The source repository is private; no public CI link or APK is claimed. |
 | [Kalori Takip](https://github.com/alidanis61615/Kalori-Takip) | [Android v1.3.0 verified release](https://github.com/alidanis61615/Kalori-Takip/actions/runs/50648357082) |
 | [TaskFlow](https://github.com/alidanis61615/TaskFlow) | [Android v1.2.0 verified release](https://github.com/alidanis61615/TaskFlow/actions/runs/50645857393) |
 | [OkuTrack](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) | [Chromium v1.3.0 verification](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-/actions/runs/50652106981) |
 | [Portfolio](https://github.com/alidanis61615/index) | [Site build and deployment](https://github.com/alidanis61615/index/actions/runs/50491326646) |
 
-These links document recorded CI runs; subsequent commits may have different results.
+The CI links document recorded runs, not subsequent commits. Doyakal's public links show the project introduction and demo screenshot, not a verified CI run.
 
 
 <details>
@@ -95,7 +95,7 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 | Proje | Çözdüğü ihtiyaç | Teknik çalışma | İncele |
 | --- | --- | --- | --- |
-| **PaketKap – Gıda İsrafını Azaltan Sürpriz Paket Uygulaması** | Kafe, fırın, restoran ve marketlerdeki fazla gıdaları uygun fiyatlı sürpriz paketlerle değerlendirmek | React 18, TypeScript, Vite, Tailwind CSS, Radix UI, React Router, Zustand, Recharts; mobil uyumlu web prototipi | [Güncel ekranlar ve kaynak kodu](https://github.com/alidanis61615/PaketKap) |
+| **Doyakal – Gıda israfını azaltmayı hedefleyen sürpriz paket uygulaması** | Kafe, fırın, restoran ve marketlerde gün sonunda kalan gıdaları değerlendirmek | React, TypeScript, Vite, Zustand; mobil uyumlu web prototipi, örnek veriler | [Proje tanıtımı](https://www.instagram.com/reel/DhVliLdSnK9/) · [Demo ekranı](https://github.com/alidanis61615/alidanis61615.github.io/blob/main/doyakal.webp) |
 | **TaskFlow** | Görevleri öncelik, kategori ve son tarihe göre düzenlemek | SQLite CRUD ve sürüm geçişleri, arama/filtreleme, kalıcı tema tercihi | [Ekranlar ve kod](https://github.com/alidanis61615/TaskFlow) · [Android APK ve demo](https://github.com/alidanis61615/TaskFlow/releases/latest) · [Ekran/SQLite testleri](https://github.com/alidanis61615/TaskFlow/tree/main/test) |
 | **Kalori Hesaplayıcı** | Beslenme kayıtlarını ve kişisel hedefleri tek yerde takip etmek | Kalori/makro hesapları, SQLite, 7/30/90 günlük analiz, JSON yedek doğrulama | [Ekranlar ve kod](https://github.com/alidanis61615/Kalori-Takip) · [Android APK ve demo](https://github.com/alidanis61615/Kalori-Takip/releases/latest) · [Yedek/SQLite testleri](https://github.com/alidanis61615/Kalori-Takip/tree/main/test) |
 | **OkuTrack** | Öğrencilerin okuma alışkanlıklarını kaydetmek ve analiz etmek | Öğrenci analizi, 7 günlük grafik, CSV raporu, JSON yedekleme | [Canlı demo](https://alidanis61615.github.io/Ogrenci-Okuma-Takip-Sistemi-/) · [Kaynak kodu](https://github.com/alidanis61615/Ogrenci-Okuma-Takip-Sistemi-) |
@@ -121,7 +121,7 @@ Trakya Üniversitesi **Mobil Teknolojileri (Ön Lisans)** bölümünden 2026 yı
 
 Görüntülerdeki kayıtlar kurgusal demo verileridir.
 
-### PaketKap – Gıda İsrafını Azaltan Sürpriz Paket Uygulaması
+### Doyakal – Gıda israfını azaltmayı hedefleyen sürpriz paket uygulaması
 
 **Mayıs 2026 – Devam ediyor** · Mobil uyumlu web uygulaması prototipi
 
@@ -138,10 +138,10 @@ Kafe, fırın, restoran ve marketlerdeki fazla gıdaların indirimli sürpriz pa
 **Prototip kapsamı:** Giriş, ödeme ve telefon doğrulama akışları simülasyondur; işletme, stok, fiyat ve çevresel etki değerleri demo verileridir.
 
 <p align="center">
-  <a href="https://github.com/alidanis61615/PaketKap"><img src="https://raw.githubusercontent.com/alidanis61615/PaketKap/main/docs/screenshots/02-musteri.jpg" alt="PaketKap ana sayfası: sürpriz paketler ve kategoriler" width="230"></a>
+  <a href="https://github.com/alidanis61615/alidanis61615.github.io/blob/main/doyakal.webp"><img src="https://raw.githubusercontent.com/alidanis61615/alidanis61615.github.io/main/doyakal.webp" alt="Doyakal mobil web ana ekranı: örnek paketler" width="230"></a>
 </p>
 
-[Güncel ekran görüntüleri, kurulum ve kaynak kodu](https://github.com/alidanis61615/PaketKap)
+[Proje tanıtımı](https://www.instagram.com/reel/DhVliLdSnK9/) · [Herkese açık demo ekranı](https://github.com/alidanis61615/alidanis61615.github.io/blob/main/doyakal.webp). Kaynak deposu özel erişimdedir; canlı sipariş veya ödeme sistemi değildir.
 
 ## Ücretsiz Python eğitimi
 
